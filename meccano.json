@@ -1,0 +1,13 @@
+{
+    "parameterSets": {
+        "n_pezzi": {
+            "$fn": "20",
+            "holeradius": "2.1844",
+            "n_buchi": "13",
+            "n_pezzi": "8",
+            "si": "25.4",
+            "thick": "0.9"
+        }
+    },
+    "fileFormatVersion": "1"
+}
